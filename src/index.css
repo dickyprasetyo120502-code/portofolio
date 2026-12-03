@@ -970,23 +970,23 @@ a {
   }
 
   .hero-photo-wrapper {
-    min-height: 360px;
+    min-height: auto;
     max-width: 340px;
   }
 
   .hero-photo {
+    width: 100%;
     max-height: 360px;
+    border-radius: 4px;
   }
 
   .navy-backdrop {
-    right: 16px;
-    width: 78%;
-    height: 82%;
+    display: none;
   }
 
   .blue-square-top {
-    top: 40px;
-    left: 16px;
+    top: -8px;
+    left: -8px;
   }
 
   .hero-role-badge {
