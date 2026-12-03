@@ -966,6 +966,7 @@ a {
   }
 
   .hero-visual {
+    order: -1;
     justify-content: center;
   }
 

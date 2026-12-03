@@ -27,7 +27,7 @@ export const PORTFOLIO_DATA = {
     cvUrl: '/assets/cv/CV-Dicky-Prasetyo.pdf',
   },
   about: {
-    workspaceImage: '/assets/images/workspace.jpeg',
+    workspaceImage: '/assets/images/workspace.png',
     paragraphs: [
       'I am a Junior Web Developer with a strong interest in building web-based applications and websites.',
       'I have a solid understanding of HTML, CSS, JavaScript, TypeScript, React.js, Node.js, Express.js, as well as database management using PostgreSQL and Prisma ORM.',
