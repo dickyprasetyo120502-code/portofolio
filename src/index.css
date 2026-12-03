@@ -907,6 +907,14 @@ a {
 }
 
 @media (max-width: 768px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
   .nav-links {
     position: fixed;
     top: 70px;
@@ -919,6 +927,7 @@ a {
     gap: 16px;
     margin: 0;
     display: none;
+    z-index: 99;
   }
 
   .nav-links.open {
@@ -929,20 +938,76 @@ a {
     display: flex;
   }
 
+  .hero {
+    padding: 36px 0 32px;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .hero-meta {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .hero-cta {
+    margin-bottom: 28px;
+  }
+
+  .hero-cta .btn {
+    flex: 1 1 auto;
+    min-width: 140px;
   }
 
   .hero-visual {
     justify-content: center;
   }
 
+  .hero-photo-wrapper {
+    min-height: 360px;
+    max-width: 340px;
+  }
+
+  .hero-photo {
+    max-height: 360px;
+  }
+
+  .navy-backdrop {
+    right: 16px;
+    width: 78%;
+    height: 82%;
+  }
+
+  .blue-square-top {
+    top: 40px;
+    left: 16px;
+  }
+
   .hero-role-badge {
-    right: 8px;
+    right: 0;
+    top: auto;
+    bottom: 16px;
+    font-size: 12px;
   }
 
   .about-skills-grid {
     grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-image {
+    height: 240px;
+  }
+
+  .blue-square-bottom {
+    right: 8px;
+    bottom: 12px;
   }
 
   .skills-col {
@@ -952,6 +1017,8 @@ a {
   .additional-skills-bar {
     flex-direction: column;
     align-items: flex-start;
+    margin-top: 32px;
+    padding: 18px;
   }
 
   .additional-divider {
@@ -963,6 +1030,12 @@ a {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
   .projects-grid,
   .exp-grid {
     grid-template-columns: 1fr;
@@ -972,7 +1045,34 @@ a {
     padding-left: 0;
   }
 
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .footer-socials {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
   .footer-divider {
     display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .skills-cards-grid,
+  .additional-items {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-buttons .btn {
+    width: 100%;
   }
 }
