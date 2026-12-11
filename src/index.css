@@ -1077,3 +1077,67 @@ a {
     width: 100%;
   }
 }
+
+
+/* ==========================================
+   3D Portfolio Depth & Mobile Responsiveness
+   ========================================== */
+html,
+body {
+  overflow-x: hidden;
+}
+
+.tilt-3d-wrapper {
+  position: relative;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+  will-change: transform;
+}
+
+.tilt-3d-wrapper > .project-card {
+  height: 100%;
+}
+
+.tilt-3d-glare {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 2;
+  transition: opacity 0.25s ease;
+}
+
+.hero-card,
+.project-card,
+.skill-group,
+.timeline-card {
+  box-shadow: 0 14px 35px -12px rgba(0, 0, 0, 0.35);
+}
+
+.hero-card:hover,
+.project-card:hover,
+.skill-group:hover {
+  box-shadow: 0 24px 48px -12px rgba(59, 130, 246, 0.22);
+}
+
+@media (max-width: 768px) {
+  .tilt-3d-wrapper {
+    transform: none !important;
+  }
+  .tilt-3d-glare {
+    display: none;
+  }
+  .hero-card:active,
+  .project-card:active,
+  .skill-group:active {
+    transform: scale(0.985);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt-3d-wrapper {
+    transition: none;
+    transform: none !important;
+  }
+}

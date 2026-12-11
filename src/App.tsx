@@ -31,6 +31,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { PORTFOLIO_DATA } from './data/portfolio';
+import Tilt3DCard from './components/Tilt3DCard';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
@@ -333,20 +334,12 @@ export default function App() {
                 <span>FEATURED PROJECTS</span>
                 <span className="eyebrow-line" />
               </div>
-              <a
-                href={PORTFOLIO_DATA.allProjectsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="view-all-link"
-              >
-                View All Projects
-                <ArrowRight size={14} />
-              </a>
             </div>
 
             <div className="projects-grid">
               {PORTFOLIO_DATA.projects.map((project, idx) => (
-                <article key={project.title} className="project-card">
+                <Tilt3DCard key={project.title} maxTilt={8}>
+                  <article className="project-card">
                   <div className="project-thumb">
                     <img
                       src={project.image}
@@ -387,6 +380,7 @@ export default function App() {
                     </div>
                   </div>
                 </article>
+                </Tilt3DCard>
               ))}
             </div>
           </div>
